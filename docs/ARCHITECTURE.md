@@ -1,26 +1,21 @@
-# Arsitektur MONO Toolkit
+# MONO Toolkit architecture
 
-| Lokasi | Peran |
+| Location | Purpose |
 | --- | --- |
-| `src/toolkit-ui.js` | Panel, pintasan, penerjemah, masker layar, dan tampilan fitur. |
-| `src/toolkit-engine.js` | Integrasi runtime Discord, log lokal, ekspor, media, dan alat server. |
-| `src/background.js` dan `src/rules.json` | Tombol toolbar, fallback terjemahan, dan aturan request ekstensi Chromium. |
-| `src/desktop-app-installer.js` dan `src/mono-update-guard.js` | Pemasangan, pencopotan, dan pemantauan integrasi desktop Windows. |
-| `installer/` | Skrip pemasangan dan pemeliharaan Windows. |
-| `scripts/` dan `tools/` | Pembuatan paket, aset, dan validasi. |
-| `assets/` | Ikon dan logo MONO. |
+| `src/toolkit-ui.js` | Panel, shortcuts, translator, screen masking, and feature views. |
+| `src/toolkit-engine.js` | Discord runtime integration, local logs, exports, media, and server tools. |
+| `src/background.js` and `src/rules.json` | Toolbar action, translation fallback, and Chromium extension request rules. |
+| `src/desktop-app-installer.js` and `src/mono-update-guard.js` | Installation, removal, and monitoring of the Windows desktop integration. |
+| `installer/` | Windows installation and maintenance scripts. |
+| `scripts/` and `tools/` | Packaging, assets, and validation. |
+| `assets/` | MONO icons and branding. |
 
-## Cara komponen terhubung
+## How the components connect
 
-Ekstensi MV3 mendeklarasikan panel dan engine di `manifest.json`. Keduanya berkomunikasi menggunakan pesan di jendela yang sama. Engine menangani interaksi dengan runtime Discord. Panel menangani tampilan, preferensi, dan input pengguna. Service worker menerima permintaan fallback terjemahan dan mengarahkan klik ikon ekstensi ke panel.
+The MV3 extension declares the panel and engine in `manifest.json`. They communicate through messages in the same window. The engine handles interactions with Discord's runtime. The panel handles display, preferences, and user input. The service worker handles translation fallback requests and opens the panel when the extension icon is clicked.
 
-Paket Windows menggunakan modul UI dan engine yang sama. Integrasi desktop berjalan setelah halaman Discord siap. Watchdog menangani instalasi Discord yang diperbarui. Lihat [Security Policy](../SECURITY.md) untuk proses pembaruan desktop bertanda tangan.
+The Windows package uses the same UI and engine modules. Desktop integration starts once the Discord page is ready. The watchdog handles Discord installation updates. See the [security policy](../SECURITY.md) for signed desktop updates.
 
-## Pengembangan dan distribusi
+## Development and distribution
 
-```sh
-npm run test:extension
-npm run scan
-```
-
-Jalankan `npm run build:release` di Windows untuk membuat installer, userscript, dan berkas OTA lokal. Paket pengguna didistribusikan lewat [GitHub Releases](https://github.com/just-mono/monotoolkit/releases). Publikasikan berkas OTA hanya setelah manifest ditandatangani.
+Run `npm run test:extension` and `npm run scan` to validate changes. Run `npm run build:release` on Windows to build the installer, userscript, and local OTA files. User packages are distributed through [GitHub Releases](https://github.com/just-mono/monotoolkit/releases). Publish OTA files only after signing the manifest.

@@ -1,71 +1,67 @@
-<p align="center"><img src="assets/icon.png" width="88" height="88" alt="Logo MONO Toolkit"></p>
+<p align="center"><img src="assets/icon.png" width="88" height="88" alt="MONO Toolkit logo"></p>
 
 <h1 align="center">MONO Toolkit</h1>
 
-<p align="center">Terjemahkan obrolan, lindungi tampilan saat streaming, dan simpan arsip chat Discord.</p>
+<p align="center">Translate conversations, protect your screen while streaming, and save Discord chat archives.</p>
 
-<p align="center">
-  <a href="https://github.com/just-mono/monotoolkit/releases/latest">Unduh rilis terbaru</a> ·
-  <a href="#pemasangan">Panduan pemasangan</a> ·
-  <a href="LICENSE">GPL-3.0</a>
-</p>
+<p align="center"><a href="https://github.com/just-mono/monotoolkit/releases/latest">Download the latest release</a> · <a href="#installation">Installation</a> · <a href="LICENSE">GPL-3.0</a></p>
 
-MONO Toolkit adalah proyek open source independen untuk komunitas multibahasa, streamer, dan pengguna yang ingin menyimpan arsip percakapan. Panelnya membuka Live Translator secara langsung dan menyediakan alat privasi, media, serta pengelolaan ruang kerja dalam satu tempat.
+MONO Toolkit is an independent open-source project for multilingual communities, streamers, and people who want to archive conversations. Its panel brings translation, privacy, media, and workspace tools together.
 
-## Unduhan
+## Downloads
 
-| Paket | Untuk siapa | Unduh |
+| Package | Platform | Download |
 | --- | --- | --- |
-| Installer Windows | Pengguna Discord Desktop di Windows | [MONO-Toolkit-Windows.zip](https://github.com/just-mono/monotoolkit/releases/latest/download/MONO-Toolkit-Windows.zip) |
-| Ekstensi Chromium | Chrome, Edge, Brave, dan browser Android yang mendukung ekstensi | [MONO-Toolkit-Chromium.zip](https://github.com/just-mono/monotoolkit/releases/latest/download/MONO-Toolkit-Chromium.zip) |
-| Userscript | Browser yang mendukung pengelola userscript | [mono-toolkit.user.js](https://github.com/just-mono/monotoolkit/releases/latest/download/mono-toolkit.user.js) |
+| Windows installer | Discord Desktop on Windows | [MONO-Toolkit-Windows.zip](https://github.com/just-mono/monotoolkit/releases/latest/download/MONO-Toolkit-Windows.zip) |
+| Chromium extension | Chrome, Edge, Brave, and compatible Android browsers | [MONO-Toolkit-Chromium.zip](https://github.com/just-mono/monotoolkit/releases/latest/download/MONO-Toolkit-Chromium.zip) |
+| Userscript | Browsers with a userscript manager | [mono-toolkit.user.js](https://github.com/just-mono/monotoolkit/releases/latest/download/mono-toolkit.user.js) |
 
-File [checksum SHA-256](https://github.com/just-mono/monotoolkit/releases/latest/download/SHA256SUMS.txt) tersedia untuk memeriksa integritas paket unduhan.
+Use [SHA-256 checksums](https://github.com/just-mono/monotoolkit/releases/latest/download/SHA256SUMS.txt) to verify your downloads.
 
-## Fitur
+## Features
 
-- **Live Translator** menampilkan terjemahan di bawah pesan dan dapat menyiapkan pratinjau terjemahan sebelum sebuah pesan dikirim.
-- **Streamer Masker** mengaburkan teks, nama, avatar, dan media yang dipilih saat layar dibagikan.
-- **Arsip chat offline** mengekspor percakapan ke HTML, TXT, atau JSON.
-- **Alat media dan ruang kerja** mencakup pratinjau emoji, soundboard, penyimpanan media, pembersih pesan, dan penataan channel serta izin server.
-- **Tema dan privasi** mencakup pilihan tema, log lokal, serta pemeriksaan tautan mencurigakan.
+- **Live Translator** displays translations below messages and can preview outgoing translations before sending.
+- **Streamer Masker** blurs selected messages, names, avatars, and media when sharing your screen.
+- **Offline chat archive** exports conversations to HTML, TXT, or JSON.
+- **Media and workspace tools** include emoji previews, soundboard audio, media downloads, message cleanup, and server channel and permission tools.
+- **Themes and privacy** include appearance presets, local logs, and suspicious-link checks.
 
-## Pemasangan
+## Installation
 
-### Browser Chromium
+### Chromium browser
 
-1. Ekstrak ZIP ekstensi.
-2. Buka `chrome://extensions` atau `edge://extensions` dan aktifkan **Developer mode**.
-3. Pilih **Load unpacked**, lalu buka folder yang berisi `manifest.json`.
-4. Muat ulang tab Discord dan klik ikon MONO untuk membuka panel.
+1. Extract the extension ZIP.
+2. Open `chrome://extensions` or `edge://extensions` and enable **Developer mode**.
+3. Select **Load unpacked** and choose the folder containing `manifest.json`.
+4. Reload Discord and click the MONO icon to open the panel.
 
 ### Windows Desktop
 
-1. Ekstrak ZIP installer dan jalankan `PASANG-MONO-TOOLKIT.bat`.
-2. Buka kembali Discord Desktop jika diperlukan.
-3. Untuk mencopotnya, jalankan `COPOT-MONO-TOOLKIT.bat` dari paket yang sama.
+1. Extract the installer ZIP and run `PASANG-MONO-TOOLKIT.bat`.
+2. Reopen Discord Desktop if needed.
+3. To uninstall, run `COPOT-MONO-TOOLKIT.bat` from the same package.
 
-Installer mengubah integrasi lokal Discord Desktop. Paket rilis ini menggunakan instalasi manual. Pindah akun melalui **Switch Accounts** bawaan Discord.
+The installer modifies the local Discord Desktop integration. This release uses manual installation. Use Discord's built-in **Switch Accounts** to change accounts.
 
-### Android dan userscript
+### Android and userscripts
 
-Gunakan browser yang mendukung paket pilihanmu, lalu ikuti [panduan pemasangan mobile](docs/PANDUAN-TESTER-MOBILE.md).
+Use a compatible browser and follow the [mobile installation guide](docs/PANDUAN-TESTER-MOBILE.md).
 
-## Pintasan
+## Keyboard shortcuts
 
-| Pintasan | Tindakan |
+| Shortcut | Action |
 | --- | --- |
-| `Alt + Q` | Buka atau tutup panel MONO |
-| `Alt + S` | Aktifkan atau nonaktifkan Streamer Masker |
-| `Alt + T` | Aktifkan atau nonaktifkan penerjemahan pesan keluar |
-| `Alt + Enter` | Kirim pesan asli atau terjemahkan sesuai mode aktif |
-| `Alt` + klik pesan | Terjemahkan pesan ke Bahasa Indonesia |
+| `Alt + Q` | Open or close the MONO panel |
+| `Alt + S` | Toggle Streamer Masker |
+| `Alt + T` | Toggle outgoing message translation |
+| `Alt + Enter` | Send the original message or translate it, depending on the active mode |
+| `Alt` + click a message | Translate the message into Indonesian |
 
-## Privasi, bantuan, dan kontribusi
+## Privacy, support, and contributions
 
-MONO menyimpan preferensi secara lokal. Saat penerjemahan dipakai, teks yang relevan dikirim ke penyedia terjemahan eksternal. Baca [kebijakan privasi](PRIVACY.md) untuk detail mode masuk, keluar, dan manual.
+MONO stores preferences locally. When translation is enabled, relevant text is sent to external translation providers. Read the [privacy policy](PRIVACY.md) for details about incoming, outgoing, and manual translation.
 
-- Laporkan bug melalui [GitHub Issues](https://github.com/just-mono/monotoolkit/issues). Sertakan versi MONO, platform, langkah reproduksi, serta hasil yang diharapkan.
-- Laporkan kerentanan melalui jalur privat di [Security Policy](SECURITY.md).
-- Untuk berkontribusi, lihat [arsitektur proyek](docs/ARCHITECTURE.md) dan jalankan `npm run test:extension` serta `npm run scan` sebelum mengirim perubahan.
-- Proyek ini menggunakan [GNU GPL v3](LICENSE). Atribusi tercantum di [CREDITS.md](CREDITS.md).
+- Report bugs through [GitHub Issues](https://github.com/just-mono/monotoolkit/issues). Include your MONO version, platform, reproduction steps, and expected behavior.
+- Report security vulnerabilities privately as described in the [security policy](SECURITY.md).
+- To contribute, read the [project architecture](docs/ARCHITECTURE.md) and run `npm run test:extension` and `npm run scan` before submitting changes.
+- This project uses the [GNU GPL v3](LICENSE). See [CREDITS.md](CREDITS.md) for attribution.

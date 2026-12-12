@@ -1,18 +1,18 @@
-# Pemasangan di browser mobile
+# Mobile browser installation
 
-Unduh paket yang sesuai dari [GitHub Releases](https://github.com/just-mono/monotoolkit/releases/latest).
+Download the appropriate package from [GitHub Releases](https://github.com/just-mono/monotoolkit/releases/latest).
 
-## Ekstensi Chromium di Android
+## Chromium extension on Android
 
-1. Gunakan browser Android yang mendukung ekstensi Chromium dan pemasangan dari file lokal.
-2. Unduh `MONO-Toolkit-Chromium.zip`.
-3. Buka pengelola ekstensi browser dan aktifkan **Developer mode**. Jika browser menerima ZIP, pilih file ZIP. Jika browser meminta folder, ekstrak ZIP dan pilih folder yang berisi `manifest.json`.
-4. Buka Discord di browser. Ketuk ikon MONO atau tombol MONO di halaman untuk membuka panel.
+1. Use an Android browser that supports Chromium extensions and local installation.
+2. Download `MONO-Toolkit-Chromium.zip`.
+3. Open the browser's extension manager and enable **Developer mode**. If it accepts ZIP files, select the ZIP. If it asks for a folder, extract the ZIP and select the folder containing `manifest.json`.
+4. Open Discord in the browser. Tap the MONO icon or the MONO button on the page to open the panel.
 
-## Pengelola userscript
+## Userscript manager
 
-1. Pasang pengelola userscript yang kompatibel dengan browser kamu.
-2. Buka atau impor `mono-toolkit.user.js`, lalu pilih **Install**.
-3. Muat ulang Discord dan ketuk tombol MONO di halaman.
+1. Install a userscript manager compatible with your browser.
+2. Open or import `mono-toolkit.user.js`, then choose **Install**.
+3. Reload Discord and tap the MONO button on the page.
 
-Kedua cara ini berjalan di Discord versi browser. [README](../README.md) mencantumkan paket Windows Desktop dan fitur yang tersedia.
+Both methods run in Discord's browser client. The [README](../README.md) lists Windows Desktop downloads and available features.

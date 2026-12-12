@@ -1,24 +1,8 @@
-# 🎖️ Kredit & Penghargaan Terbuka (Open Source Credits)
+# Open-source credits
 
-Proyek **MONO Toolkit** dibangun dengan semangat berbagi pengetahuan dari komunitas open-source:
+MONO Toolkit builds on contributions and ideas from the open-source community.
 
----
-
-### 🌟 Pengembang & Kontributor:
-
-1. **[Komunitas Pengembang Web & UI Open-Source](https://github.com/victornpb)**
-   * Inspirasi pola manajemen DOM, utilitas pembersihan pesan, dan eksplorasi komponen web modern.
-
-2. **[6Together9 & MONO Core Team](https://github.com/6Together9)**
-   * Perancangan arsitektur antarmuka 4 Pilar (*Activity, Privacy, Tools, System*).
-   * Streamer & Screenshot Masker (*Peek-on-Hover*), CSS Theme Engine, dan Dual-Direction Live Chat Translator.
-
-3. **[Han (@just-mono)](https://github.com/just-mono)**
-   * Pengelola resmi, integrasi open-source, dan sistem pemeliharaan desktop lokal.
-
-4. **aamiaa** dan **Nick Aidil ([nvckai](https://github.com/nvckai))**
-   * Atribusi untuk kode dasar berlisensi GPL-3.0 dari pengembangan terdahulu. Pemberitahuan hak cipta dipertahankan di [LICENSE](LICENSE).
-
----
-
-Terima kasih kepada seluruh kontributor open source atas dedikasi dan inspirasinya.
+- **[victornpb and the open-source web and UI community](https://github.com/victornpb)** provided inspiration for DOM management, message cleanup utilities, and web components.
+- **[6Together9 and the MONO Core Team](https://github.com/6Together9)** designed the four-part interface, Streamer and Screenshot Masker, CSS theme engine, and two-way Live Chat Translator.
+- **[Han (@just-mono)](https://github.com/just-mono)** maintains the project and its desktop integration.
+- **aamiaa and [Nick Aidil (nvckai)](https://github.com/nvckai)** are credited for GPL-3.0 foundation code used during earlier development. Copyright notices are preserved in [LICENSE](LICENSE).
