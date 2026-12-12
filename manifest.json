@@ -1,0 +1,109 @@
+{
+  "manifest_version": 3,
+  "name": "MONO Toolkit",
+  "version": "0.45.1",
+  "description": "MONO Toolkit: Modular Desktop & Web Productivity Suite (Live Translator, Streamer Privacy Mask, Custom Themes, Media Library, Offline Archive)",
+  "icons": {
+    "16": "assets/icon_16.png",
+    "32": "assets/icon_32.png",
+    "48": "assets/icon_48.png",
+    "128": "assets/icon.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/icon_16.png",
+      "32": "assets/icon_32.png",
+      "48": "assets/icon_48.png",
+      "128": "assets/icon.png"
+    },
+    "default_title": "MONO Toolkit"
+  },
+  "permissions": [
+    "declarativeNetRequestWithHostAccess",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://discord.com/*",
+    "https://canary.discord.com/*",
+    "https://ptb.discord.com/*",
+    "https://*.discord.com/*",
+    "https://translate.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://discord.com/*",
+        "https://canary.discord.com/*",
+        "https://ptb.discord.com/*"
+      ],
+      "exclude_matches": [
+        "https://discord.com/login*",
+        "https://discord.com/register*",
+        "https://discord.com/reset*",
+        "https://discord.com/oauth2*",
+        "https://canary.discord.com/login*",
+        "https://canary.discord.com/register*",
+        "https://canary.discord.com/reset*",
+        "https://canary.discord.com/oauth2*",
+        "https://ptb.discord.com/login*",
+        "https://ptb.discord.com/register*",
+        "https://ptb.discord.com/reset*",
+        "https://ptb.discord.com/oauth2*"
+      ],
+      "js": [
+        "src/toolkit-ui.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://discord.com/*",
+        "https://canary.discord.com/*",
+        "https://ptb.discord.com/*"
+      ],
+      "js": [
+        "src/toolkit-engine.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN",
+      "exclude_matches": [
+        "https://discord.com/login*",
+        "https://discord.com/register*",
+        "https://discord.com/reset*",
+        "https://discord.com/oauth2*",
+        "https://canary.discord.com/login*",
+        "https://canary.discord.com/register*",
+        "https://canary.discord.com/reset*",
+        "https://canary.discord.com/oauth2*",
+        "https://ptb.discord.com/login*",
+        "https://ptb.discord.com/register*",
+        "https://ptb.discord.com/reset*",
+        "https://ptb.discord.com/oauth2*"
+      ]
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "src/rules.json"
+      }
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/*"
+      ],
+      "matches": [
+        "https://discord.com/*",
+        "https://canary.discord.com/*",
+        "https://ptb.discord.com/*"
+      ]
+    }
+  ]
+}

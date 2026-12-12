@@ -1,0 +1,22 @@
+{
+  "version": "0.45",
+  "build": 2026121209,
+  "updateType": "patch",
+  "title": "Bug Fix & Performance Patch",
+  "summary": "Panel produktivitas, perbaikan penerjemah, dan pengurangan kerja latar belakang.",
+  "releaseDate": "2026-12-12T20:03:36.626Z",
+  "files": [
+    {
+      "name": "toolkit-ui.js",
+      "sha256": "29e338018fc21013572699dcd6567f30b9678e2922a5730bdf8c0f37cbefc1d9"
+    },
+    {
+      "name": "toolkit-engine.js",
+      "sha256": "b2d4d62593fd9de32a6e98819cbd9e822e9c29fed957141c06ed20f70accdc28"
+    },
+    {
+      "name": "desktop-app-installer.js",
+      "sha256": "a362450cc51e6de4f451d6677541d25209e3d0a69d4f128f287be62e20d7d019"
+    }
+  ]
+}

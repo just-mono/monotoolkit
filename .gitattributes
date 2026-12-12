@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+release/ota/*.js text eol=lf
+release/ota/*.json text eol=lf
+release/ota/*.sig text eol=lf

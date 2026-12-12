@@ -1,0 +1,33 @@
+{
+  "name": "mono-toolkit",
+  "version": "0.45.1",
+  "description": "MONO Toolkit - Modular Desktop & Web Productivity Suite (Translator, Privacy Mask, Themes, Offline Archive)",
+  "main": "src/desktop-app-installer.js",
+  "homepage": "https://github.com/just-mono/monotoolkit",
+  "scripts": {
+    "start": "node src/desktop-app-installer.js",
+    "uninstall": "node src/desktop-app-installer.js --uninstall",
+    "watchdog": "node src/mono-update-guard.js --watch",
+    "build:release": "node scripts/package-pc-release.js",
+    "upload": "node scripts/upload-to-github.js",
+    "scan": "node tools/scan-clean.js",
+    "test:extension": "node tools/validate-extension.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/just-mono/monotoolkit.git"
+  },
+  "keywords": [
+    "productivity",
+    "translator",
+    "privacy-mask",
+    "themes",
+    "electron",
+    "gpl"
+  ],
+  "author": "Han (@just-mono)",
+  "license": "GPL-3.0-only",
+  "bugs": {
+    "url": "https://github.com/just-mono/monotoolkit/issues"
+  }
+}

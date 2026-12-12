@@ -1,0 +1,33 @@
+# Discord & Chrome Temporary Metadata
+_metadata/
+
+# Logs & Runtime State
+*.log
+desktop-injection.log
+guard.pid
+mono-guard-launcher.vbs
+mono-settings.json
+*.tmp.*
+*.bak
+
+# Environment & Secrets
+.env
+.env.*
+
+# Build Outputs & Archives
+/dist/
+*.zip
+release/MONO-Toolkit-PC/
+release/github-publish-*/
+
+# Node & Package Managers
+node_modules/
+npm-debug.log*
+
+# IDE, Editor, and OS junk
+.continue/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
